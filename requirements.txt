@@ -1,3 +1,3 @@
-Django
-pillow
-requests
+Django==6.0.4
+pillow==12.2.0
+requests==2.33.1
