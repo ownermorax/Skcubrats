@@ -25,7 +25,7 @@
 ### 1. Клонирование репозитория
 
 ```bash
-git clone https://gitlab.informatics.ru/hackathon-2026/web-start-project
+git clone https://github.com/ownermorax/Skcubrats
 cd web-start-project
 ```
 
